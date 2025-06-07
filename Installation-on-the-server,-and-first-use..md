@@ -19,8 +19,8 @@ After that, you should start your server and the plugin will do everything for y
 | `port` | default port - 3306 |
 
 # Other important settings
-### `settings.locale` - Choice of plugin localization. `(ru/en)`
-### `settings.default-reason` - Default punishment reason
-### `logs-settings.delete-log-element.filter` - Punishment removal selection filter.
-### `logs-settings.delete-log-element.storage-time` - The time  after which the penalty will be removed from the logs.
-### `logs-settings.delete-log-element.unloading-delete-elements` - Will deleted penalties be unloaded from history?
+##### `settings.locale` - Choice of plugin localization. `(ru/en)`
+##### `settings.default-reason` - Default punishment reason
+##### `logs-settings.delete-log-element.filter` - Punishment removal selection filter.
+##### `logs-settings.delete-log-element.storage-time` - The time  after which the penalty will be removed from the logs.
+##### `logs-settings.delete-log-element.unloading-delete-elements` - Will deleted penalties be unloaded from history?
