@@ -1,5 +1,5 @@
 # Permissions in the plugin.
-### Here I will present a table in the form of all the commands, and descriptions for them.
+##### Here I will provide a table of all the permissions and their descriptions.
 
 | Permission | Description |
 | ------- | ----------- |
