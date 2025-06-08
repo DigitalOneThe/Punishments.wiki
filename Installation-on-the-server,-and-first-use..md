@@ -3,6 +3,7 @@
 
 > [!WARNING]
 > Java 17 is Required for the plugin to work.
+> Also, for the plugin to work correctly you will need to install LuckPerms on your server.
 
 
 ## `Initiation`
